@@ -8,8 +8,6 @@ import tf
 from geometry_msgs.msg import PoseStamped
 
 
-
-
 if __name__ == '__main__':
 
 

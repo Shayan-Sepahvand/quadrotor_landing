@@ -60,4 +60,16 @@ class landing():
         self.maskedImg  = cv2.bitwise_and(resizedimg, binImg, None)
         return self
 
+
+    def reverse_index(some_of_the_orb_points, all_of_the_orb_points):
+        
+        nonzerointensity = np.nonzero(some_of_the_orb_points)
+        li = zip(nonzerointensity[0], nonzerointensity[1])
+        index_of_landing_points = []
+        for  yc, xc in li:
+            for key, value in all_of_the_orb_points.items():
+                if (yc == value[0]) and (xc == value[1]):
+                    index_of_landing_points.append(key)
+            
+        return index_of_landing_points
 # ___________________________________________________________________________________
