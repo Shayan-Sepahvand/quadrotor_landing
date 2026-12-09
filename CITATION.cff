@@ -1,0 +1,28 @@
+# Citation for the research article associated with this code archive.
+cff-version: 1.2.0
+message: "If you refer to this research, please cite the associated article."
+title: "Fuzzy Image-Based UAV Landing: Research Code Archive"
+type: software
+authors:
+  - family-names: Sepahvand
+    given-names: Shayan
+preferred-citation:
+  type: article
+  title: "A Novel Fuzzy Image-Based UAV Landing Using RGBD Data and Visual SLAM"
+  authors:
+    - family-names: Sepahvand
+      given-names: Shayan
+    - family-names: Amiri
+      given-names: Niloufar
+    - family-names: Masnavi
+      given-names: Houman
+    - family-names: Mantegh
+      given-names: Iraj
+    - family-names: Janabi-Sharifi
+      given-names: Farrokh
+  journal: Drones
+  year: 2024
+  volume: 8
+  issue: 10
+  article-number: "594"
+  doi: 10.3390/drones8100594
